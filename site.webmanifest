@@ -1,0 +1,17 @@
+{
+  "name": "훈민정음 전자 복원본 · Hunminjeongeum Digital Restoration",
+  "short_name": "훈민정음",
+  "description": "1446년 해례본과 1459년 언해본 조선 목판 원형 및 방점·옛한글 학술 열람기",
+  "lang": "ko",
+  "display": "standalone",
+  "background_color": "#dce3dd",
+  "theme_color": "#dce3dd",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

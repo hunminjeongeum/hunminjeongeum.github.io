@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var stored = localStorage.getItem('color-scheme');
+        var scheme =
+          stored === 'light' || stored === 'dark' || stored === 'light dark'
+            ? stored
+            : 'light dark';
+        var meta = document.querySelector('meta[name="color-scheme"]');
+        if (meta) {
+          meta.content = scheme;
+        }
+      } catch (_error) {
+        // Ignore storage errors in restricted browsing contexts.
+      }
+    </script>
+    <meta name="theme-color" content="#dce3dd" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1826" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="1446년 훈민정음 해례본(한문 원문)과 1459년 언해본(중세국어 국역)을 목판 나란히 대조하며 구절별 현대어·영문 해석을 열람합니다." />
+    <title>해례본 · 언해본 대조 열람 · 훈민정음 전자 복원본</title>
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="keywords" content="훈민정음, 訓民正音, 훈민정음 해례본, 훈민정음 언해본, 세종대왕, 나랏말싸미, 방점, 옛한글, 쌍행소주, 월인석보, 국보 제70호, 유네스코 세계기록유산, 목판본, 한글 창제 원리" />
+    <link rel="canonical" href="https://hunminjeongeum.github.io/parallel/" />
+    <link rel="alternate" hreflang="ko" href="https://hunminjeongeum.github.io/parallel/" />
+    <link rel="alternate" hreflang="en" href="https://hunminjeongeum.github.io/en/parallel/" />
+    <link rel="alternate" hreflang="x-default" href="https://hunminjeongeum.github.io/parallel/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="훈민정음 전자 복원본" />
+    <meta property="og:title" content="해례본 · 언해본 대조 열람 · 훈민정음 전자 복원본" />
+    <meta property="og:description" content="1446년 훈민정음 해례본(한문 원문)과 1459년 언해본(중세국어 국역)을 목판 나란히 대조하며 구절별 현대어·영문 해석을 열람합니다." />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://hunminjeongeum.github.io/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="훈민정음 전자 복원본 — 1446 해례본과 1459 언해본" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="해례본 · 언해본 대조 열람 · 훈민정음 전자 복원본" />
+    <meta name="twitter:description" content="1446년 훈민정음 해례본(한문 원문)과 1459년 언해본(중세국어 국역)을 목판 나란히 대조하며 구절별 현대어·영문 해석을 열람합니다." />
+    <meta name="twitter:image" content="https://hunminjeongeum.github.io/og-image.jpg" />
+    <meta name="twitter:image:alt" content="훈민정음 전자 복원본" />
+    <meta property="og:url" content="https://hunminjeongeum.github.io/parallel/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"해례본 · 언해본 대조 열람","inLanguage":"ko","description":"1446년 훈민정음 해례본(한문 원문)과 1459년 언해본(중세국어 국역)을 목판 나란히 대조하며 구절별 현대어·영문 해석을 열람합니다.","url":"https://hunminjeongeum.github.io/parallel/"}</script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/textures/hanji-light.png?v=2" as="image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+KR:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-BG6-sUJG.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-solid-DYgAw8eE.js">
+    <link rel="modulepreload" crossorigin href="/assets/seo-meta-BT7Uy8n8.js">
+    <link rel="stylesheet" crossorigin href="/assets/seo-meta-Cuf2HUwl.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-2WX71hIT.css">
+  </head>
+  <body>
+    <noscript>훈민정음 전자 복원본을 열람하려면 자바스크립트를 켜 주세요.</noscript>
+    <div id="root"><div class="seo-prerender" style="max-width:52rem;margin:0 auto;padding:1.5rem 1.25rem;font-family:'Noto Serif KR',Georgia,serif;line-height:1.7;color:#15201c"><header style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;border-bottom:1px solid #bfcbc2;padding-bottom:0.75rem;margin-bottom:1.5rem"><a href="/" style="font-weight:700;text-decoration:none;color:inherit">훈민정음 전자 복원본</a><nav aria-label="주요 판본" style="display:flex;flex-wrap:wrap;gap:0.9rem;font-size:0.92rem"><a href="/haeryebon/">1446 해례본</a><a href="/eonhaebon/">1459 언해본</a><a href="/parallel/">대조 열람</a><a href="/en/parallel/" hreflang="en">English</a></nav></header><main id="main-content"><h1>해례본 · 언해본 대조 열람</h1><p>1446년 훈민정음 해례본(한문 원문)과 1459년 언해본(중세국어 국역)을 목판 나란히 대조하며 구절별 현대어·영문 해석을 열람합니다.</p><article><h2>어제 서문 ① · 나랏말ᄊᆞ미</h2><p>1446년 해례본 1가면은 표제 「訓民正音」 아래 어제 서문 전문(54자)과 초성 ‘ㄱ’을 7행 11자 한문으로 간결하게 판각하였다. 반면 1459년 언해본 1가–1나면은 표제를 「世宗御製訓民正音」으로 높이고, 한자마다 동국정운식 소자 한자음, 쌍행소주 협주(‘제’·‘어제’·‘국’·‘지’·‘어’·‘중국’ 풀이), 1자 내려쓴 15세기 국어 언해(“나랏〮말〯ᄊᆞ미〮 中듀ᇰ國귁〮에〮달아〮”)의 3단 체제로 풀어 썼다.</p></article><article><h2>어제 서문 ② · 어린 백성</h2><p>해례본 1가면 제3~4행의 “故愚民有所欲言而終不得伸其情者多矣”는 언해본 2가–2나면에서 “이〮런젼ᄎᆞ〮로〮어린〮百ᄇᆡᆨ〮姓셔ᇰ〮이〮 니르고〮져〮호ᇙ〮배〮이셔〮도〮 ᄆᆞᄎᆞᆷ〮내〯제ᄠᅳ〮들〮시러〮펴디〮몯ᄒᆞᇙ노〮미〮하니〮라”로 풀이된다. 쌍행소주 “愚ᅌᅮᆼ는어릴〮씨라”는 15세기 ‘어리다’가 ‘어리석다’의 뜻이었음을 증명하는 핵심 문헌 근거다.</p></article><article><h2>어제 서문 ③ · 스물여덟 자</h2><p>해례본 1가면 제5~6행 “予爲此憫然新制二十八字欲使人人易習便於日用矣”는 언해본 3가–3나면에서 “내〮이〮ᄅᆞᆯ〮爲윙〮ᄒᆞ〮야〮어〯엿비〮너겨〮 새〮로〮스〮믈〮여듧〮字ᄍᆞᆼ〮ᄅᆞᆯ〮ᄆᆡᇰᄀᆞ〮노니”로 옮겨졌다. 종결 허사 또한 해례본은 ‘矣’, 언해본과 세종실록은 ‘耳’를 써 두 판본의 미세한 문헌 차이를 보여 준다.</p></article><article><h2>초성 아음 · ㄱ ㅋ ㆁ</h2><p>해례본 1가 끝행(ㄱ)과 1나 앞부분(ㄲ·ㅋ·ㆁ)이 언해본 3나 끝부분과 4가–4나면에 걸쳐 상설된다. 해례본은 각자병서(並書如虯字初彂聲)를 1자 내려쓴 별도 행으로 판각하고 속자 ‘彂’을 쓴 반면, 언해본은 정자 ‘發’을 쓰고 ‘어금니(牙)’·‘초발성(初發聲)’·‘병서(並書)’를 모두 우리말로 번역하였다.</p></article><article><h2>초성 설음 · ㄷ ㅌ ㄴ</h2><p>해례본 1나면 후반(ㄷ·ㄸ·ㅌ·ㄴ)과 언해본 5가–5나면을 대조한다. 혀끝이 윗잇몸에 닿아 나는 설음(舌音, 혓소리)의 대표 한자 斗(두)·覃(담)·呑(탄)·那(나)를 통해 평음·전탁(병서)·격음·비음의 사분 체계를 한눈에 살필 수 있다.</p></article><article><h2>초성 순음 · ㅂ ㅍ ㅁ</h2><p>해례본 2가면 앞부분(ㅂ·ㅃ·ㅍ·ㅁ)은 간송본 1940년 복원면으로, 순음(脣音) 대표자 彆(별)·步(보)·漂(표)·彌(미)를 나열한다. 언해본 6가–6나면에서는 이를 ‘입시울〮소리’로 언해하고 한자마다 동국정운식 음가와 입성·거성 방점을 정밀히 표기하였다.</p></article><article><h2>초성 치음 · ㅈ ㅊ ㅅ</h2><p>해례본 2가면 후반(ㅈ·ㅉ·ㅊ) 및 2나면 첫머리(ㅅ·ㅆ)와 언해본 7가–7나면을 대조한다. 치음(齒音, 니쏘리)의 대표자 卽(즉)·慈(자)·侵(침)·戌(술)·邪(사)가 동국정운식 정음 표기와 15세기 국어 풀이로 대응된다.</p></article><article><h2>초성 후음·반설·반치 · ㆆ ㅎ ㅇ ㄹ ㅿ</h2><p>현대 한글에서 소실된 여린히읗(ㆆ, 挹)·쌍히읗(ㆅ, 洪)·반치음(ㅿ, 穰)과 후음 ㅎ·ㅇ, 반설음 ㄹ이 해례본 2나면(및 3가 1행)과 언해본 8가–9가면에 완벽히 대응한다. 언해본에서는 목구멍소리(목소리)·반혓소리·반니쏘리의 음운 설명을 생생한 15세기 구어로 읽어 볼 수 있다.</p></article><article><h2>중성 ① · ㆍ ㅡ ㅣ ㅗ ㅏ</h2><p>해례본 3가면은 천·지·인 삼재 기본 모음 ㆍ(呑)·ㅡ(卽)·ㅣ(侵)와 초출자 ㅗ(洪)·ㅏ(覃)·ㅜ(君)를 7행 안에 압축 제시한다. 언해본 9나–10가면은 이를 “가온ᄃᆡᆺ소리”(중성)로 풀어 쓰며, 아래아(ㆍ)를 포함한 양성·중성 모음에는 ‘ᄂᆞᆫ〮’, 음성 모음 ㅡ에는 ‘는〮’을 쓰는 엄격한 15세기 모음조화를 보여 준다.</p></article><article><h2>중성 ② · ㅜ ㅓ ㅛ ㅑ ㅠ ㅕ</h2><p>해례본 3나면의 나머지 중성 ㅓ(業)·ㅛ(欲)·ㅑ(穰)·ㅠ(戌)·ㅕ(彆)와 종성복용초성·순경음 연서 규정이 언해본 10나–11나면에 걸쳐 대응한다. 특히 언해본 11나면은 “乃냉〯終쥬ᇰㄱ소리〮ᄂᆞᆫ 다시〮 첫〮소리〮ᄅᆞᆯ〮 ᄡᅳ〮ᄂᆞ〮니라”로 훈민정음의 획기적 종성 원리를 우리말로 천명한다.</p></article><article><h2>운용·합자·종성 규례</h2><p>해례본 4가면 전반의 연서(순경음 ㅸ)·합용병서·중성 부서 위치(ㆍㅡㅗㅜㅛㅠ는 초성 아래, ㅣㅏㅓㅑㅕ는 초성 오른쪽)·합자성음 규례가 언해본 12가–13가면에 상세히 풀이된다. 모아쓰기(음절 단위 결합)의 공간 배치 원리를 원문 한문과 15세기 국어 해설로 나란히 확인할 수 있다.</p></article><article><h2>사성 방점·치두정치 규례</h2><p>해례본 4가면 후반의 사성 방점 규정(왼쪽 1점 거성, 2점 상성, 무점 평성, 입성 가점 동)은 언해본 13나–14가면에 그대로 이어진다. 나아가 1459년 언해본 14나–15나면은 해례본에 없던 ‘중국 한음 치두음(ᅎ·ᅔ·ᅏ·ᄼ·ᄽ)과 정치음(ᅐ·ᅕ·ᅑ·ᄾ·ᄿ) 구별’ 규례를 독자적으로 증보하여 언해본만의 음운사적 가치를 더한다.</p></article></main></div></div>
+  </body>
+</html>
