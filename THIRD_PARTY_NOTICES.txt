@@ -1,0 +1,83 @@
+THIRD-PARTY SOFTWARE, FONT, AND GLYPH NOTICES
+Hunminjeongeum Digital Edition (https://hunminjeongeum.github.io/)
+
+This project incorporates third-party open-source software, open-licensed
+fonts, and open-licensed glyph vector outlines. Each component remains
+subject to its own license as listed below.
+
+The 1446 Hunminjeongeum Haeryebon and 1459 Hunminjeongeum Eonhaebon primary
+historical texts are in the public domain.
+
+============================================================================
+1. RUNTIME OPEN-SOURCE SOFTWARE (MIT LICENSE)
+============================================================================
+
+- solid-js
+  Copyright (c) 2016-2025 Ryan Carniato
+  License: MIT License
+
+- csstype
+  Copyright (c) 2017-2018 Fredrik Nicol
+  License: MIT License
+
+- seroval
+  Copyright (c) 2025 Alexis Munsayac
+  License: MIT License
+
+- seroval-plugins
+  Copyright (c) 2025 Alexis Munsayac
+  License: MIT License
+
+MIT License Text:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice (including the next
+paragraph where applicable) shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+============================================================================
+2. BUNDLED & WEB FONTS (SIL OPEN FONT LICENSE 1.1)
+============================================================================
+
+- HunminYetHangulSerif (/fonts/HunminYetHangulSerif.woff2)
+  Subsetted and renamed derivative (Modified Version) of NanumMyeongjo
+  YetHangul, with Reserved Font Names ("Nanum" / "나눔") removed in
+  compliance with Section 3 of the SIL Open Font License 1.1.
+  Original Font Copyright (c) 2010-2014 NAVER Corporation / NHN Corporation
+  (https://hangeul.naver.com). Font designed by FONTRIX Inc.
+  License: SIL Open Font License, Version 1.1
+  Full verbatim license: /fonts/OFL-HunminYetHangulSerif.txt
+
+- Noto Serif KR (loaded via Google Fonts)
+  Copyright (c) Google Inc.
+  License: SIL Open Font License, Version 1.1
+  Source: https://fonts.google.com/specimen/Noto+Serif+KR
+
+- Cormorant Garamond (loaded via Google Fonts)
+  Copyright (c) Christian Thalmann
+  License: SIL Open Font License, Version 1.1
+  Source: https://fonts.google.com/specimen/Cormorant+Garamond
+
+============================================================================
+3. RARE CJK EXTENSION B HANJA VECTOR GLYPHS (GLYPHWIKI LICENSE)
+============================================================================
+
+- Rare Hanja SVG outlines for 𠤷 (U+20937), 𣖄 (U+23584), and 𪓟 (U+2A4DF)
+  Derived from GlyphWiki KAGE Mingcho glyph outlines.
+  Source: https://en.glyphwiki.org/
+  License: GlyphWiki License
+  Terms: https://en.glyphwiki.org/wiki/GlyphWiki:License

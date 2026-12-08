@@ -1,6 +1,12 @@
-Copyright (c) 2014, NHN Corporation / NAVER Corporation (https://hangeul.naver.com).
-Font designed by FONTRIX Inc.
-With Reserved Font Name "Nanum" and "나눔".
+Copyright (c) 2010, NAVER Corporation (http://www.nhncorp.com), with Reserved Font Name Nanum, Naver Nanum, NanumGothic, Naver NanumGothic, NanumMyeongjo, Naver NanumMyeongjo, NanumBrush, Naver NanumBrush, NanumPen, Naver NanumPen, Naver NanumGothicEco, NanumGothicEco, Naver NanumMyeongjoEco, NanumMyeongjoEco, Naver NanumGothicLight, NanumGothicLight, NanumBarunGothic, Naver NanumBarunGothic, NanumSquareRound, NanumBarunPen, 나눔, 네이버 나눔, 나눔고딕, 네이버 나눔고딕, 나눔명조, 네이버 나눔명조, 나눔손글씨, 네이버 나눔손글씨, 나눔바른고딕, 네이버 나눔바른고딕, 나눔스퀘어라운드, 나눔바른펜.
+Copyright (c) 2014 NHN Corporation. All rights reserved. Font designed by FONTRIX Inc.
+
+Derivative Modification Notice:
+HunminYetHangulSerif is a Modified Version derived from NanumMyeongjo YetHangul
+(subsetted to the Hangul, Archaic Jamo, Bangjeom, and PUA codepoints attested in
+the Hunminjeongeum Digital Edition while preserving OpenType Old Hangul shaping
+tables) and renamed in compliance with SIL OFL 1.1 Condition 3. No Reserved Font
+Name is claimed for HunminYetHangulSerif.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -39,7 +45,8 @@ distributed by the Copyright Holder(s).
 
 "Modified Version" refers to any derivative made by adding to, deleting,
 or substituting -- in part or in whole -- any of the components of the
-Original Version, by changing formats or by changing the formats.
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
 
 "Author" refers to any designer, engineer, programmer, technical
 writer or other person who contributed to the Font Software.
